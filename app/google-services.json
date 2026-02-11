@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1046553397631",
+    "project_id": "cscebox",
+    "storage_bucket": "cscebox.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1046553397631:android:64d4416546d013eaf2b24a",
+        "android_client_info": {
+          "package_name": "com.example.cscebox"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAEVZlaBP1ADRb_hkBCD9NfF2nUCTHL6AQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
